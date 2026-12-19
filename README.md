@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Dhruvi Bhansali! 👋
 
-<!--
-**dhruvi-bhansali/dhruvi-bhansali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Mathematics undergraduate at CHRIST (Deemed to be University), Bengaluru.
 
-Here are some ideas to get you started:
+💻 Interested in software development, Python programming and web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- **Languages:** Python, Kotlin, JavaScript, PHP
+- **Web:** HTML, CSS
+- **Databases:** MySQL, SQL
+- **Python Libraries:** NumPy, Pandas, Matplotlib, Seaborn
+- **Mobile Development:** Android SDK, AndroidX, RecyclerView
+- **Tools:** Android Studio, VS Code, XAMPP
+
+### Projects
+- **PeakGlide:** Gondola ride booking website developed during my web development internship.
+- **Waste Management App:** Android application built using Kotlin and XML for waste classification and pickup scheduling.
+- **Serverless Inventory Restock Notification System:** Academic team project involving AWS services and frontend–backend communication.
+
+### Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/dhruvi-bhansali-a971bb361)
